@@ -38,7 +38,7 @@ coin_flipping/
 
 1. **Clone the repository**
    ```bash
-   
+   https://github.com/Harhsa3733/Coin_Flip.git
    cd coin-flipping
 
 2. **Install dependencies and start the server**
