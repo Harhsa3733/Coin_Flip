@@ -57,8 +57,8 @@ coin_flipping/
  - Inspired by beginner React tutorials and UI design best practices
 
 
-##📬 Contact
-LinkedIn :- https://www.linkedin.com/in/harsha-vardhan-5b6ab8106/ 
-GitHub :- https://github.com/Harhsa3733
+**📬 Contact**
+-LinkedIn :- https://www.linkedin.com/in/harsha-vardhan-5b6ab8106/ 
+-GitHub :- https://github.com/Harhsa3733
 
 
